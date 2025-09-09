@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="logo.jpg.png">
+    <title>🎂 Happy Birthday Baby 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="brand">
+            <img src="logo.jpg.png" alt="logo" class="logo">
+            <span class="brand-name">Jeraldine's Birthday Album</span>
+        </div>
+    </div>
+</header>
+
+<main class="container page">
+    <section class="hero">
+        <div>
+            <p class="eyebrow">Special Day</p>
+            <h1>🎉 Happy Birthday <span class="accent">Baby</span> 🎉</h1>
+            <p class="lede">
+                A gallery of memories, smiles, and joy to celebrate you on this wonderful day 💖.
+            </p>
+        </div>
+        <div class="hero-media">
+            <img src="img1.jpg.jpeg" alt="Cover Photo" class="profile">
+        </div>
+    </section>
+
+    <!-- Centered Slideshow -->
+    <section class="slideshow-wrapper">
+        <h2 class="accent">✨✨</h2>
+        <div class="slideshow">
+            <img src="img20.jpg.jpeg" alt="Slideshow 1">
+            <img src="img3.jpg.jpeg" alt="Slideshow 2">
+            <img src="img15.jpg.jpeg" alt="Slideshow 3">
+            <img src="img18.jpg.jpeg" alt="Slideshow 5">
+            <img src="img21.jpg.jpeg" alt="Slideshow 6">
+            <img src="img23.jpg.jpeg" alt="Slideshow 7">
+            <img src="img24.jpg.jpeg" alt="Slideshow 8">
+            <img src="img25.jpg.jpeg" alt="Slideshow 9">
+            <img src="img22.jpg.jpeg" alt="Slideshow 10">
+            <img src="img17.jpg.jpeg" alt="Slideshow 11">
+            <img src="img5.jpg.jpeg" alt="Slideshow 12">
+            <img src="img9.jpg.jpeg" alt="Slideshow 13">
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="page">
+        <h2 class="accent">Photo Album</h2>
+        <div class="cards">
+            <div class="card"><img src="img6.jpg.jpeg" alt="Birthday 1"></div>
+            <div class="card"><img src="img8.jpg.jpeg" alt="Birthday 2"></div>
+            <div class="card"><img src="img2.jpg.jpeg" alt="Birthday 3"></div>
+            <div class="card"><img src="img11.jpg.jpeg" alt="Birthday 4"></div>
+            <div class="card"><img src="img12.jpg.jpeg" alt="Birthday 5"></div>
+            <div class="card"><img src="img13.jpg.jpeg" alt="Birthday 6"></div>
+            <div class="card"><img src="img14.jpg.jpeg" alt="Birthday 11"></div>
+            <div class="card"><img src="img4.jpg.jpeg" alt="Birthday 12"></div>
+        </div>
+    </section>
+
+    <!-- Three Special Photos -->
+    <section class="special-photos page">
+        <h2 class="accent">🌟 Special Moments 🌟</h2>
+        <div class="three-photos">
+            <img src="img7.jpg.jpeg" alt="Special Photo 1">
+            <img src="img10.jpg.jpeg" alt="Special Photo 2">
+            <img src="img16.jpg.jpeg" alt="Special Photo 3">
+        </div>
+    </section>
+
+    <!-- Letter -->
+    <section class="letter page">
+        <h2 class="accent">💌 A Birthday Letter 💌</h2>
+        <p>
+            Dear Baby,<br><br>
+            Happy Birthday! 🎂💙
+
+            Always take care of yourself, okay? You’re the most precious passenger in my life, and I want you safe no matter how rough the flight gets.
+
+            I love you, and I’m thankful because even when the skies aren’t clear, you still choose to stay with me. You’re my co-pilot, and with you by my side, I know I can fly through anything.
+
+            Enjoy your special day, Baby. Let’s keep flying together, no matter where life takes us. ✈️❤️,<br>
+            Your Birthday Well-Wisher 🎉
+        </p>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>Made with 💙 by your cutesyy baby</p>
+    </div>
+</footer>
+
+<!-- 🎶 Floating Music Button -->
+<button id="music-btn">🎵 Play Music</button>
+<audio id="bg-music" loop>
+    <source src="birthday.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const musicBtn = document.getElementById("music-btn");
+    const music = document.getElementById("bg-music");
+    let playing = false;
+
+    musicBtn.addEventListener("click", () => {
+        if (playing) {
+            music.pause();
+            musicBtn.textContent = "🎵 Play Music";
+        } else {
+            music.play();
+            musicBtn.textContent = "⏸ Pause Music";
+        }
+        playing = !playing;
+    });
+</script>
+</body>
+</html>
